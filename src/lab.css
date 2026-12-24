@@ -1,0 +1,5 @@
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#bar { position: fixed; left: 12px; right: 12px; bottom: 10px; display: flex; gap: 12px; align-items: center; font: 12px monospace; color: #bbb; }
+#bar input { flex: 1; }
+.bare #bar { display: none; }
