@@ -2,6 +2,8 @@
 
 All datasets in `public/data/`, `public/textures/`, and `src/data/orbits.js` are reproduced or derived from freely reusable scientific and open-licensed sources. Reproducible build scripts live in `pipeline/`.
 
+These files are **not** covered by the MIT licence of the code: each one keeps the licence of its source, given below.
+
 ---
 
 ## Star Catalogue & Constellations

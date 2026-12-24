@@ -52,4 +52,4 @@ Les distances entre les planètes sont raccourcies pendant le voyage ; le bouton
 
 Cartes et données : NASA, [Solar System Scope](https://www.solarsystemscope.com/textures/) (CC BY 4.0), [catalogue HYG](https://codeberg.org/astronexus/hyg) et [Stellarium](https://stellarium.org/) (CC BY-SA 4.0), JPL. Le détail, fichier par fichier, est dans [docs/SOURCES.md](docs/SOURCES.md). Police : Jost (licence OFL).
 
-Projet étudiant de Lincy, construit avec des agents IA (Claude et Gemini) sous sa direction. Code sous licence MIT ; les données dérivées de HYG et de Stellarium (`public/data/`) restent sous CC BY-SA 4.0.
+Projet étudiant de Lincy, construit avec des agents IA (Claude et Gemini) sous sa direction. Code sous [licence MIT](LICENSE). Elle ne couvre pas les cartes (`public/textures/`) ni les données (`public/data/`), qui gardent la licence de leur source : CC BY-SA 4.0 pour celles tirées de HYG et de Stellarium.
