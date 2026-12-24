@@ -1,0 +1,12 @@
+/* The story in pictures: without JavaScript, or when the browser has no WebGL 2. */
+html { scrollbar-width: auto; }
+body::after, #view, #shade, #labels, #player, .wait { display: none !important; }
+body.is-loading .beat { visibility: visible; }
+#top { position: static; }
+#story { pointer-events: auto; max-width: 760px; margin: 0 auto; padding: 48px var(--side) 96px; }
+#story > p { margin-bottom: 40px; }
+.chapter { height: auto; margin-bottom: 76px; }
+.beat, .beat--title, .beat--mass { position: static; width: auto; margin-top: 26px; opacity: 1 !important; transform: none; translate: none !important; pointer-events: auto; text-shadow: none; }
+.beat p { max-width: 34em; }
+.still { display: block; width: 100%; height: auto; border-radius: 4px; }
+.actions, .masses, .life, .birth, .is-loading .know, .is-loading .link { display: none !important; }
