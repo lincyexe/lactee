@@ -1,0 +1,193 @@
+{
+  "callisto": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "earth-clouds": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": false
+  },
+  "earth-day": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "earth-night": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "earth-normal": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": false
+  },
+  "earth-water": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": false
+  },
+  "europa": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "ganymede": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "io": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "jupiter": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "mars": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "mars-normal": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": false
+  },
+  "mercury": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "moon": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "moon-normal": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": false
+  },
+  "neptune": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "pluto": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "saturn": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "saturn-ring": {
+    "sizes": [
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "sky": {
+    "sizes": [
+      2048,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "titan": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "uranus": {
+    "sizes": [
+      1024,
+      2048
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "venus-clouds": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  },
+  "venus-surface": {
+    "sizes": [
+      1024,
+      4096
+    ],
+    "ext": "webp",
+    "color": true
+  }
+}
