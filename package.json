@@ -1,0 +1,22 @@
+{
+  "name": "lactee",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The history of our galaxy in real-time 3D",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tools/test.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jost": "^5.3.1",
+    "playwright-core": "1.49",
+    "vite": "^8.4.5"
+  }
+}
